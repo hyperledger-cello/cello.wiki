@@ -12,7 +12,7 @@ provide your access token as password, your real password will not work.
 
 After this is done, you should see a new repo named cello in your own github account.
 
-Now you will be on the master branch of your repo.
+If you look at your .git/config file, you should have two remotes, one is named `origin` and the other is named using your id, and one branch named `master`.
 
 ## Contribute code
 
