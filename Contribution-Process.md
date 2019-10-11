@@ -35,3 +35,7 @@ $ git push
 ## Create a pull request
 
 Open your project repo at github, and create a pull request from the new `fix_bug` branch back to the official Cello project.
+
+TODO: how to create pull request via the CLI?
+
+https://hub.github.com/ might be helpful, but not test yet.
