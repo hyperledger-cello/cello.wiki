@@ -39,3 +39,7 @@ Open your project repo at github, and create a pull request from the new `fix_bu
 TODO: how to create pull request via the CLI?
 
 https://hub.github.com/ might be helpful, but not test yet.
+
+This document uses a tool and seems to me made the process extremely simple and all in command line.
+
+https://julien.danjou.info/git-pull-request-command-line-tool/
