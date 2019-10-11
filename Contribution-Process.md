@@ -3,7 +3,7 @@
 ## Clone and Fork the project
 
 ```bash
-$ hub clone https://github.com/litong01/cello.git
+$ hub clone https://github.com/hyperledger/cello.git
 $ cd cello
 $ hub fork
 ```
