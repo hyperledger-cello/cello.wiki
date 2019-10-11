@@ -2,8 +2,6 @@
  
 ## Clone and Fork the project
 
-And clone it to local:
-
 ```bash
 $ hub clone https://github.com/litong01/cello.git
 $ cd cello
