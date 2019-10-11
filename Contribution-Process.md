@@ -25,7 +25,7 @@ $ git remote add upstream https://github.com/hyperledger/cello.git
 Checkout a new feature branch, commit the code change and push to your repo.
 
 ```bash
-$ git fetch upstream master && git rebase -i FETCH_HEAD && git push -f origin
+$ git fetch upstream master && git rebase FETCH_HEAD && git push -f origin
 $ git checkout -b fix_bug
 $ # do the code change
 $ git commit -a -s
