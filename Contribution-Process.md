@@ -27,18 +27,23 @@ Checkout a new feature branch, commit the code change and push to your repo.
 ```bash
 $ git fetch upstream master && git rebase FETCH_HEAD && git push -f origin
 $ git checkout -b fix_bug
-$ # do the code change
+$ # do the code change at fix_bug branch
 $ git commit -a -s
-$ git push
+$ git push --set-upstream origin fix_bug
 ```
 
 ## Create a pull request
 
 Open your project repo at github, and create a pull request from the new `fix_bug` branch back to the official Cello project.
 
-TODO: how to create pull request via the CLI?
+If you want to create the pull request via CLI, you can use the [hub](https://hub.github.com/) tool at the `fix_bug` branch.
 
-https://hub.github.com/ might be helpful, but not test yet.
+```bash
+$ brew install hub
+$ hub pull-request
+```
+
+Optionally.
 
 This document uses a tool and seems to me made the process extremely simple and all in command line.
 
