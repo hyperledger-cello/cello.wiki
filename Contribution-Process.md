@@ -1,0 +1,37 @@
+
+## Fork the project
+
+Fork from the hyperledger/cello project, as your own project.
+
+And clone it to local:
+
+```bash
+$ git clone git@github.com:<GITHUB_USER>/cello.git
+```
+
+Now you will be on the master branch of your repo.
+
+## Config the repo
+
+Enter the repo and setup the official repo as the upstream
+
+```bash
+$ cd cello
+$ git remote add upstream https://github.com/hyperledger/cello.git
+```
+
+## Contribute code
+
+Checkout a new feature branch, commit the code change and push to your repo.
+
+```bash
+$ git fetch upstream master && git rebase -i FETCH_HEAD && git push -f origin
+$ git checkout -b fix_bug
+$ # do the code change
+$ git commit -a -s
+$ git push
+```
+
+## Create a pull request
+
+Open your project repo at github, and create a pull request from the new `fix_bug` branch back to the official Cello project.
