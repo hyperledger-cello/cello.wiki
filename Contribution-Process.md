@@ -30,8 +30,6 @@ $ hub push --set-upstream origin fix_bug
 $ hub pull-request
 ```
 
-If you want to create the pull request via CLI, you can use the tool at the `fix_bug` branch.
-
 Optionally.
 
 This document uses a tool and seems to me made the process extremely simple and all in command line.
