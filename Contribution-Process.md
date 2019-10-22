@@ -1,6 +1,10 @@
 ## Install [hub](https://hub.github.com/) tool 
 
-Once you have hub tool installed, you can use hub command anywhere you use git command since hub is a wrapper to git. hub requires git to be present in your system, so do not remove git.
+```bash
+$ brew install hub
+```
+
+Once you have hub tool installed, you can use hub command anywhere you use git command since hub is a wrapper to git. `hub` requires git to be present in your system, so do not remove git.
  
 ## Clone and Fork the project
 
