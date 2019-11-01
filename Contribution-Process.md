@@ -43,7 +43,7 @@ $ hub push --set-upstream origin issue-xxx
 ## Create a pull request
 
 ```bash
-$ hub pull-request
+$ hub pull-request [-b upstream:master] [-r <REVIEWERS> ]
 ```
 
 After review an approved, you can delete the issue branch.
