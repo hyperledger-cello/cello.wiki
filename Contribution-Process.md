@@ -1,8 +1,15 @@
 ## Install [hub](https://hub.github.com/) tool 
 
-```bash
-$ brew install hub
-```
+platform | manager | command to run
+---------|---------|---------------
+macOS, Linux | [Homebrew](https://docs.brew.sh/Installation) | `brew install hub`
+Windows | [Scoop](http://scoop.sh/) | `scoop install hub`
+Windows | [Chocolatey](https://chocolatey.org/) | `choco install hub`
+Fedora Linux | [DNF](https://fedoraproject.org/wiki/DNF) | `sudo dnf install hub`
+Arch Linux | [pacman](https://wiki.archlinux.org/index.php/pacman) | `sudo pacman -S hub`
+FreeBSD | [pkg(8)](http://man.freebsd.org/pkg/8) | `pkg install hub`
+Debian | [apt(8)](https://manpages.debian.org/buster/apt/apt.8.en.html) | `sudo apt install hub`
+Ubuntu | [Snap](https://snapcraft.io) | `snap install hub --classic`
 
 Once you have hub tool installed, you can use hub command anywhere you use git command since hub is a wrapper to git. `hub` requires git to be present in your system, so do not remove git.
  
