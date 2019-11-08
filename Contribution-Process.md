@@ -43,12 +43,14 @@ $ hub push --set-upstream origin issue-xxx
 Commit message policy
 
 ```
-[#issue-no] Commit Title
+[#issue-no] Short Title
 
-Commit Message
+Detailed Commit Message
+
+Close #issue-no
 ```
 
-And if you want to auto close related issue, can see the [doc](https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords).
+And if you want to auto close related issue, can see the [closing-issues-using-keywords](https://help.github.com/en/github/managing-your-work-on-github/closing-issues-using-keywords).
 
 ## Create a pull request
 
