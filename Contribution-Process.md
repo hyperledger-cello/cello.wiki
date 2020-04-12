@@ -1,9 +1,28 @@
+## [Install and configure Git](https://confluence.atlassian.com/get-started-with-bitbucket/install-and-set-up-git-860009658.html)
+
+On Linux, you can use
+
+```bash
+sudo apt-get update
+sudo apt-get install git -y
+# Configure the username, replace First Last:
+git config --global user.name "First Last"
+#Configure the email, replace example@example.com:
+git config --global user.email "example@example.com"
+```
+
 ## [Install hub](https://github.com/github/hub#installation)
 
 On macOS, you can use 
 
 ```bash
 $ brew install hub
+```
+
+On Linux, you can use
+
+```
+sudo snap install hub --classic
 ```
 
 `hub` requires `git`, and can replace its commands for most cases.
