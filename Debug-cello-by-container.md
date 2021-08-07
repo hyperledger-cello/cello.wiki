@@ -2,7 +2,7 @@
 # 1、Compile container image
 At present, you need to start two containers，hyperledger/cello-api-engine and postgres;
 
-* hyperledger/cello-api-engine：
+> * hyperledger/cello-api-engine：
 In the cello directory，Using the command，make api-engine。
 
 * postgres：
