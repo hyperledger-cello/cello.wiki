@@ -33,14 +33,14 @@ sudo snap install hub --classic
 $ hub clone https://github.com/hyperledger/cello.git
 $ cd cello
 $ hub fork --remote-name=origin
-$ git branch master --set-upstream-to origin/master
+$ git branch main --set-upstream-to origin/main
 ```
 
 If ask for the github password, provide the access token as password. Now there will be a `cello` repo under your own github account.
 
 Check the .git/config file, there will be two remotes:
 
-* `origin`: Your own repo, and the `master` branch will track it;
+* `origin`: Your own repo, and the `main` branch will track it;
 * `upstream`: The official `hyperledger/cello` repo.
 
 You only need to do this forking once.
@@ -52,7 +52,7 @@ Sync your repo with the official one.
 Checkout a new feature branch, commit the code change and push to your repo. Suppose your issue number is `xxx`.
 
 ```bash
-$ git fetch upstream master && git rebase FETCH_HEAD && git push -f origin
+$ git fetch upstream main && git rebase FETCH_HEAD && git push -f origin
 $ hub checkout -b issue-xxx
 $ # do the code change at fix_bug branch
 $ hub commit -a -s
@@ -74,13 +74,13 @@ And if you want to auto close related issue, can see the [closing-issues-using-k
 ## Create a pull request
 
 ```bash
-$ hub pull-request [-b upstream:master] [-r <REVIEWERS> ]
+$ hub pull-request [-b upstream:main] [-r <REVIEWERS> ]
 ```
 
 After review an approved, you can delete the issue branch.
 
 ```bash
-$ git fetch upstream master && git rebase FETCH_HEAD && git push -f origin
+$ git fetch upstream main && git rebase FETCH_HEAD && git push -f origin
 $ git push -d origin issue-xxx
 $ git branch -d issue-xxx
 ```
