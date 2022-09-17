@@ -56,6 +56,7 @@ $ git fetch upstream main && git rebase FETCH_HEAD && git push -f origin
 $ hub checkout -b issue-xxx
 $ # do the code change at fix_bug branch
 $ hub commit -a -s
+$ make check # checking code format
 $ hub push --set-upstream origin issue-xxx
 ```
 
