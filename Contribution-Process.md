@@ -30,7 +30,7 @@ sudo snap install hub --classic
 ## Clone and Fork the project
 
 ```bash
-$ hub clone https://github.com/hyperledger/cello.git
+$ hub clone https://github.com/hyperledger-cello/cello.git
 $ cd cello
 $ hub fork --remote-name=origin
 $ git branch main --set-upstream-to origin/main
@@ -41,7 +41,7 @@ If ask for the github password, provide the access token as password. Now there 
 Check the .git/config file, there will be two remotes:
 
 * `origin`: Your own repo, and the `main` branch will track it;
-* `upstream`: The official `hyperledger/cello` repo.
+* `upstream`: The official `hyperledger-cello/cello` repo.
 
 You only need to do this forking once.
 
